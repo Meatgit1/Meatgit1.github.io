@@ -7,6 +7,8 @@ Meet’s introduction connects his interest in space exploration with his intere
 ## Edit the site
 
 - `index.html`: page structure, summaries, education, and contact route.
+- `assets/project-index.css` styles the selected project entries and full-size diagram links.
+- `profile-en.html` and `profil-de.html` hold the English and German engineering profiles. `assets/profile-sheet.css` provides their screen and A4 print layouts. After editing either profile, refresh its matching download in `assets/meet-bhalani-en.pdf` or `assets/meet-bhalani-de.pdf`.
 - `assets/styles.css`: layout, responsive styles, and dialog presentation.
 - `assets/portfolio.js`: project case studies, filters, mobile navigation, and accessible native dialogs.
 - `assets/notebook.css`: the compact engineering-notebook cards and attribution links.

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Meet Bhalani studies aerospace engineering at FH Aachen. Explore his work in satellite operations, electrical calibration, spacecraft verification, and independent software.">
-  <meta name="theme-color" content="#101a21">
+  <meta name="theme-color" content="#f7f5ef">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Meet Bhalani — Aerospace engineering & computational systems">
   <meta property="og:description" content="Meet the engineer behind the work, from a calibration bench and spacecraft ground systems to graduate research at FH Aachen.">
@@ -18,6 +18,7 @@
   <link rel="stylesheet" href="assets/sail-explorer.css">
   <link rel="stylesheet" href="assets/notebook.css">
   <link rel="stylesheet" href="assets/fieldbook.css">
+  <link rel="stylesheet" href="assets/project-index.css">
   <link rel="stylesheet" href="assets/signals-lab.css">
   <link rel="stylesheet" href="assets/portrait.css">
   <link rel="stylesheet" href="assets/engineering-views.css">
@@ -37,18 +38,20 @@
       <a class="brand" href="#top" aria-label="Meet Bhalani, back to top"><span class="brand-sail" aria-hidden="true"></span>Meet Bhalani</a>
       <nav class="site-nav" aria-label="Main navigation" data-open="false">
         <button class="menu-toggle" type="button" aria-controls="primary-links" aria-expanded="false"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-        <div class="nav-links" id="primary-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#workbench">Workbench</a><a href="#notebook">Notebook</a><a class="nav-contact" href="#contact">Contact</a></div>
+        <div class="nav-links" id="primary-links"><a href="#work">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#workbench">Workbench</a><a href="#notebook">Notebook</a><a class="nav-contact" href="#contact">Contact</a></div>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="cover cover--engineering" id="top" aria-labelledby="hero-title">
-      <div class="shell cover-inner">
-        <div class="cover-copy">
-          <p class="eyebrow"><span class="cover-rule"></span>Aerospace engineering · FH Aachen</p>
+    <section class="introduction" id="top" aria-labelledby="hero-title">
+      <div class="intro-inner shell">
+        <div class="intro-copy">
+          <p class="intro-kicker">Aerospace engineer <span aria-hidden="true">/</span> Aachen, Germany</p>
           <h1 id="hero-title">Meet <em>Bhalani</em></h1>
-          <p class="cover-lead">I study aerospace engineering at FH Aachen. I support satellite operations, program calibration procedures, and build software that makes everyday work a little easier.</p>
-          <div class="cover-actions"><a class="button button-cover" href="#about">Why aerospace?</a><a class="cover-secondary" href="#workbench">Try the workbench</a></div>
+          <p class="intro-lead">I build tools for people who operate spacecraft and calibrate electrical instruments.</p>
+          <p class="intro-bio">I’m a master’s student at FH Aachen, specialising in Space Exploration Engineering. I like taking a task someone repeats every day and making it easier to do well.</p>
+          <div class="intro-actions"><a class="button intro-primary" href="#work">Explore my projects</a><a class="intro-text-link" href="#about">My story</a></div>
+          <nav class="intro-profiles" aria-label="Professional profile"><span>Engineering profile</span><a href="profile-en.html" lang="en" hreflang="en" aria-label="Engineering profile in English">English</a><a href="profil-de.html" lang="de" hreflang="de" aria-label="Ingenieurprofil auf Deutsch">Deutsch</a></nav>
         </div>
         <figure class="engineering-views" aria-label="Explore Meet’s engineering work">
           <fieldset class="engineering-selector">
@@ -88,10 +91,78 @@
       </div>
     </section>
     <nav class="domain-bar" aria-label="Areas of work"><div class="shell domain-grid">
-      <a href="#study-path"><small>At FH Aachen</small><span>Space exploration engineering</span></a>
-      <a href="#ground"><small>In satellite operations</small><span>Spacecraft ground systems</span></a>
-      <a href="#calibration"><small>On the test bench</small><span>Calibration &amp; automation</span></a>
+      <a href="#study-path"><small>Space exploration engineering</small><span>FH Aachen</span></a>
+      <a href="#ground"><small>Satellite operations</small><span>German Orbital Systems</span></a>
+      <a href="#calibration"><small>Calibration &amp; automation</small><span>Megger</span></a>
     </div></nav>
+    <section class="work-section work-index shell section-space" id="work" aria-labelledby="work-title">
+      <div class="work-index-head">
+        <h2 id="work-title">Selected work</h2>
+        <div class="work-toolbar js-only">
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All work <span>04</span></button>
+            <button type="button" class="filter" data-filter="aerospace" aria-pressed="false">Aerospace <span>02</span></button>
+            <button type="button" class="filter" data-filter="software" aria-pressed="false">Software <span>02</span></button>
+          </div>
+          <p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all 4 projects</p>
+        </div>
+      </div>
+      <div class="project-grid">
+        <article class="project-card" data-category="aerospace" id="project-command">
+          <div class="project-copy">
+            <p class="project-meta">Bachelor’s thesis · FH Aachen / GOS</p>
+            <h3>A command the operator can check</h3>
+            <p class="project-description">I put the command summary, checksum, and expected reply length on one screen so an engineer could check a CubeSat propulsion command before testing.</p>
+            <ul class="project-methods" aria-label="Technologies and methods"><li>Python / PySide6</li><li>Yamcs</li><li>XTCE / XML</li></ul>
+            <button class="case-link js-only" type="button" data-case="command" aria-haspopup="dialog">Explore the thesis</button>
+          </div>
+          <a class="project-plate" href="assets/work-command.svg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size command-verification workflow in a new tab">
+            <img src="assets/work-command.svg" width="800" height="460" alt="Operator selections feed command checks and a mission-database definition." loading="lazy">
+            <span class="plate-caption" aria-hidden="true">View full-size diagram</span>
+          </a>
+        </article>
+        <article class="project-card" data-category="aerospace" id="project-sail">
+          <div class="project-copy">
+            <p class="project-meta">Master’s research · In progress</p>
+            <h3>Solar-sail rendezvous</h3>
+            <p class="project-description">I refine a candidate steering history, replay it from the original departure state, and check the spacecraft’s position and velocity against the planet’s at arrival.</p>
+            <ul class="project-methods" aria-label="Technologies and methods"><li>C++ / Python</li><li>CasADi / Ipopt</li><li>Orbital dynamics</li></ul>
+            <button class="case-link js-only" type="button" data-case="sail" aria-haspopup="dialog">Explore the research</button>
+          </div>
+          <a class="project-plate" href="assets/work-sail.svg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size solar-sail research diagram in a new tab">
+            <img src="assets/work-sail.svg" width="800" height="460" alt="An ideal sail and incoming sunlight above a search, refinement, and verification sequence." loading="lazy">
+            <span class="plate-caption" aria-hidden="true">View full-size diagram</span>
+          </a>
+        </article>
+        <article class="project-card" data-category="software" id="project-ledger">
+          <div class="project-copy">
+            <p class="project-meta">Independent software · Mac &amp; Android</p>
+            <h3>Heera Hisab · Diamond Ledger</h3>
+            <p class="project-description">I kept the entry order of a handwritten Gujarati ledger and gave each batch its own record so a second entry on the same day preserves the first.</p>
+            <ul class="project-methods" aria-label="Technologies and methods"><li>JavaScript / Python</li><li>Android / Java</li><li>SQLite</li></ul>
+            <button class="case-link js-only" type="button" data-case="ledger" aria-haspopup="dialog">Explore Heera Hisab</button>
+          </div>
+          <a class="project-plate" href="assets/work-ledger.svg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size ledger interface sketch in a new tab">
+            <img src="assets/work-ledger.svg" width="800" height="460" alt="A fictional Gujarati-first ledger with an entry grid, review panel, and stored draft." loading="lazy">
+            <span class="plate-caption" aria-hidden="true">View full-size diagram</span>
+          </a>
+        </article>
+        <article class="project-card" data-category="software" id="project-gst">
+          <div class="project-copy">
+            <p class="project-meta">Independent software · Desktop prototype</p>
+            <h3>GST Local Pro</h3>
+            <p class="project-description">I linked each flagged field to its spreadsheet row and made the export check run again when a reviewer changes an input.</p>
+            <ul class="project-methods" aria-label="Technologies and methods"><li>Electron / Node.js</li><li>Data validation</li><li>Source tracing</li></ul>
+            <button class="case-link js-only" type="button" data-case="gst" aria-haspopup="dialog">Explore GST Local Pro</button>
+          </div>
+          <a class="project-plate" href="assets/work-gst.svg" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size spreadsheet review diagram in a new tab">
+            <img src="assets/work-gst.svg" width="800" height="460" alt="A fictional spreadsheet report moves through checks and review before export." loading="lazy">
+            <span class="plate-caption" aria-hidden="true">View full-size diagram</span>
+          </a>
+        </article>
+      </div>
+      <p class="work-note">Diagrams are illustrative. The software examples use fictional records.</p>
+    </section>
     <section class="portrait-section shell section-space" id="about" aria-labelledby="about-title">
       <div class="portrait-body" id="approach">
         <p class="eyebrow">About me</p>
@@ -101,6 +172,7 @@
           <p>I used to look up at the stars and wonder what was out there. I chose aerospace because I wanted to understand how we could actually get there. Someone has to build the rocket, design the satellite, and keep it working once it’s up there.</p>
           <p>I’m just as interested in what happens when satellites look back at Earth. Someone finding their way with a phone or getting online through a satellite link is using space technology to do something ordinary. I love that about this field.</p>
           <p>The part I enjoy most is saving someone time or effort. That might mean programming a calibration procedure a colleague can run again, or building a ledger that lets someone enter the day’s work in the Gujarati they already use. Those projects belong together for me.</p>
+          <p>I like understanding the physics well enough to explain it simply. Take a question from calibration. If an instrument gives you the same reading five times, how do you know it’s right? <a href="#calibration-lab">Try it on the workbench.</a></p>
         </div>
       </div>
       <aside class="study-path" id="study-path" aria-labelledby="study-title"><h3 id="study-title">My path at FH Aachen</h3>
@@ -123,16 +195,6 @@
             <div class="role-actions"><button type="button" class="role-case js-only" data-case="calibration" aria-haspopup="dialog">Inside a MET/CAL procedure</button><a href="#calibration-lab">Try the calibration experiment</a></div></article>
         </div>
       </div>
-    </section>
-    <section class="work-section shell section-space" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><div><p class="eyebrow">Project portfolio</p><h2 id="work-title">Selected work</h2></div><p class="section-intro">My bachelor’s verification tool, my master’s research, and two offline applications built around the people who use them.</p></div>
-      <div class="work-toolbar js-only"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All work <span>04</span></button><button type="button" class="filter" data-filter="aerospace" aria-pressed="false">Aerospace <span>02</span></button><button type="button" class="filter" data-filter="software" aria-pressed="false">Software <span>02</span></button></div><p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all 4 projects</p></div>
-      <div class="project-grid">
-        <article class="project-card" data-category="aerospace" id="project-command"><div class="project-image"><img src="assets/work-command.svg" alt="A conceptual workflow connecting operator inputs, command checks and ground software." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Bachelor’s thesis</span><span>Spacecraft verification</span></div><h3>A command the operator can check</h3><p>My bachelor’s thesis brought propulsion command preparation, verification, and mission-database definitions into a graphical workflow.</p><ul class="tags" aria-label="Technologies and methods"><li>Python / PySide6</li><li>Yamcs</li><li>XTCE / XML</li></ul><button class="case-link js-only" type="button" data-case="command" aria-haspopup="dialog">Explore the thesis</button></article>
-        <article class="project-card" data-category="aerospace" id="project-sail"><div class="project-image project-image-dark"><img src="assets/work-sail.svg" alt="An original schematic of solar-sail geometry and a trajectory-refinement workflow." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Master’s research</span><span class="project-status"><span aria-hidden="true"></span>Ongoing</span></div><h3>Solar-sail rendezvous</h3><p>How I take a steering history found by evolutionary search, refine it, and check the resulting encounter independently.</p><ul class="tags" aria-label="Technologies and methods"><li>C++ / Python</li><li>CasADi / Ipopt</li><li>Orbital dynamics</li></ul><button class="case-link js-only" type="button" data-case="sail" aria-haspopup="dialog">Explore the research</button></article>
-        <article class="project-card" data-category="software" id="project-ledger"><div class="project-image"><img src="assets/work-ledger.svg" alt="A synthetic ledger interface showing entry, review and report stages without real records." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Independent software</span><span>Mac &amp; Android</span></div><h3>Heera Hisab · Diamond Ledger</h3><p>A Gujarati-first ledger that keeps the entry order of a handwritten book and lets people pick up a draft offline.</p><ul class="tags" aria-label="Technologies and methods"><li>JavaScript / Python</li><li>Android / Java</li><li>SQLite</li></ul><button class="case-link js-only" type="button" data-case="ledger" aria-haspopup="dialog">Explore the project</button></article>
-        <article class="project-card" data-category="software" id="project-gst"><div class="project-image"><img src="assets/work-gst.svg" alt="An abstract spreadsheet-to-review pipeline with validation and export stages, using no client data." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Independent software</span><span>Desktop prototype</span></div><h3>GST Local Pro</h3><p>An offline desktop tool that lets an accountant trace a reported figure to the spreadsheet rows behind it.</p><ul class="tags" aria-label="Technologies and methods"><li>Electron / Node.js</li><li>Data validation</li><li>Review workflows</li></ul><button class="case-link js-only" type="button" data-case="gst" aria-haspopup="dialog">Explore the project</button></article>
-      </div><p class="work-note">Illustrations show the engineering concepts. The software examples use fictional records.</p>
     </section>
     <section class="bench-section" id="workbench" aria-labelledby="bench-title"><div class="shell section-space">
       <div class="section-heading"><div><p class="eyebrow">Interactive models</p><h2 id="bench-title">The workbench</h2></div><p class="section-intro">Change one input and watch what follows. The three experiments use illustrative values.</p></div>
@@ -272,6 +334,15 @@
           <h3>MiddleClick for the Magic Mouse</h3><p>A personal Swift/AppKit adaptation for Magic Mouse gestures, with intent checks, separate sensitivity controls, and cancellation when the input context changes.</p>
           <ul class="tags" aria-label="Technologies and methods"><li>Swift / AppKit</li><li>Input state machines</li><li>Lifecycle checks</li></ul><p class="notebook-attribution">Personal fork of <a href="https://github.com/artginzburg/MiddleClick" target="_blank" rel="noopener noreferrer">MiddleClick</a> · GPL-3.0</p><button class="case-link js-only" type="button" data-case="gestures" aria-haspopup="dialog">Read the project notes</button>
         </article>
+      </div>
+    </section>
+    <section class="public-profile shell" id="profile" aria-labelledby="profile-title">
+      <div><p class="eyebrow">Professional profile</p><h2 id="profile-title">My work on one page.</h2>
+        <p>Experience, education, selected projects, and languages. Read the profile online or download a copy.</p>
+      </div>
+      <div class="profile-options">
+        <div><a href="profile-en.html" lang="en" hreflang="en">English profile</a><a href="assets/meet-bhalani-en.pdf" download aria-label="Download the English profile PDF">Download PDF</a></div>
+        <div lang="de"><a href="profil-de.html" hreflang="de">Deutsches Profil</a><a href="assets/meet-bhalani-de.pdf" download aria-label="Deutsches Profil als PDF herunterladen">PDF herunterladen</a></div>
       </div>
     </section>
     <section class="contact-band" id="contact" aria-labelledby="contact-title"><div class="shell contact-inner">
