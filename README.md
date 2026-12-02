@@ -2,7 +2,7 @@
 
 A responsive, buildless portfolio at **https://meetbhalani.tech**.
 
-The site brings together solar-sail trajectory research, a CubeSat command-verification bachelor's thesis, ground-segment contributions at GOS, and two independent software projects. An engineering notebook adds an Io communications team study, a coauthored life-support review, individual atmospheric-entry coursework, and a personal MiddleClick adaptation.
+The site brings together solar-sail trajectory research, a CubeSat command-verification bachelor's thesis, ground-segment contributions at GOS, and two independent software projects. The workbench pairs an ideal-sail explorer with a vibration lab inspired by individual MATLAB coursework. The engineering notebook covers structural mechanics, Io communications, life support, atmospheric entry and a personal MiddleClick adaptation.
 
 ## Edit the site
 
@@ -13,7 +13,9 @@ The site brings together solar-sail trajectory research, a CubeSat command-verif
 - `assets/sail-model.mjs`: public, normalized ideal-sail physics and diagram geometry.
 - `assets/sail-explorer.js` and `assets/sail-explorer.css`: angle slider, drag handle, presets, readouts, and presentation.
 - `tests/sail-model.test.mjs`: analytic reference cases, vector invariants, geometry, and boundary checks.
-- `assets/*.svg`: original conceptual illustrations and favicon.
+- `assets/fieldbook.css` and `assets/fieldbook.js` style the portfolio, manage the workbench tabs and honour reduced-motion preferences.
+- `assets/signals-lab.js`, `assets/signals-lab.css` and `assets/signals-model.mjs` implement the synthetic vibration experiment.
+- `assets/sail-cover.jpg` is an AI-generated concept illustration. The SVGs are conceptual diagrams.
 - `CNAME`: the custom domain; retain it when updating the website.
 - `.nojekyll`: direct static publishing without Jekyll processing.
 - `robots.txt` and `sitemap.xml`: basic discovery metadata.
@@ -30,7 +32,11 @@ At fixed sunlight and distance, a flat perfect reflector has normalized accelera
 
 Reference: [Wawrzyniak & Howell (2011), section 2, equation (4)](https://engineering.purdue.edu/people/kathleen.howell.1/Publications/Journals/2011_IJAE_WawHow.pdf). The geometry and examples are original illustrations derived from this public force law, not thesis output.
 
-Run the dependency-free model checks with Node.js: `node --test tests/sail-model.test.mjs`.
+## Vibration lab
+
+Visitors change the frequency and amplitude of a second sine wave superposed on a fixed 3 Hz wave. The app samples one second at 128 Hz and computes the displayed single-sided Fourier amplitudes from those samples. This separate one-axis example uses generated values. It contains no recorded sensor traces or course submissions.
+
+Run both models’ checks with `node --test tests/*.test.mjs`.
 
 ## Public content
 

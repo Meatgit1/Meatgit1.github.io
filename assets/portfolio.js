@@ -5,63 +5,55 @@ document.documentElement.classList.replace("no-js", "js");
 const cases = {
   sail: {
     eyebrow: "01 / Master’s research · Ongoing",
-    title: "Steering with sunlight.",
-    summary: "How can evolutionary neurocontrol and local optimisation work together to refine an ideal solar-sail rendezvous trajectory?",
+    title: "Solar-sail rendezvous",
+    summary: "Crossing a planet’s orbit is only part of a rendezvous. The spacecraft must arrive alongside the planet with the right velocity.",
     facts: [["Focus", "Interplanetary rendezvous"], ["Context", "M.Sc. research · FH Aachen"], ["Status", "Research in progress"]],
     sections: [
-      ["The problem", "A rendezvous requires a spacecraft to match a moving target’s position and velocity at the same epoch. With a solar sail, the direction of the sail changes how sunlight contributes to the motion, so the steering history is part of the trajectory problem."],
-      ["What I’m building", "My current work connects a native C++ trajectory tool, InTrance, to a Python local-optimisation workflow. Evolutionary neurocontrol provides candidate histories; constrained optimisation refines the steering schedule. The work involves model interfaces, numerical integration, multiple shooting, and consistent treatment of the mission constraints."],
-      ["How I check it", "Refinement is followed by independent continuous propagation and replay in the original simulation. I keep solver convergence, numerical consistency, and mission acceptance as separate questions, so a successful solve is interpreted alongside the resulting trajectory checks."],
-      ["Where it stands", "The research is ongoing and uses an ideal-sail model. This overview describes the method; it does not claim a globally optimal trajectory or a flight-qualified solution."]
+      ["Finding a starting flight", "In my master’s research, InTrance uses an evolutionary search to find candidate steering histories. I connected its C++ simulation to a Python optimiser that adjusts the sail angles to explore shorter feasible flights."],
+      ["Checking the arrival", "I replay the refined steering schedule from the original departure state. At arrival I compare the spacecraft’s position and velocity with the planet’s. I also propagate the same schedule independently to check whether the two calculations agree."]
     ],
-    takeaway: "A useful optimisation result needs a clear path from candidate to independently checked trajectory.",
+    takeaway: "Two simulations can agree closely and still show a spacecraft missing its target.",
     tags: ["C++", "Python", "CasADi", "Ipopt", "Multiple shooting", "Numerical integration", "Orbital dynamics"]
   },
   command: {
     eyebrow: "02 / Bachelor’s thesis · Completed",
-    title: "From input to verified command.",
-    summary: "A graphical command-verification workflow and mission-database integration for CubeSat electric propulsion.",
+    title: "A command the operator can check",
+    summary: "For my bachelor’s thesis at FH Aachen with German Orbital Systems, I built an operator interface for checking commands to a CubeSat propulsion system.",
     facts: [["Focus", "Command and telemetry verification"], ["Context", "Bachelor’s thesis · FH Aachen / GOS"], ["Interface", "Python / PySide6"]],
     sections: [
-      ["The problem", "An operator’s readable input has to become a correctly defined command that the surrounding ground software understands. Interface definitions, validation, and the operator tool need to stay consistent."],
-      ["My contribution", "I developed a Python/PySide6 interface for telecommand generation and worked with XTCE/XML command and telemetry definitions in Yamcs. The thesis connected interface-level inputs with packet-level checks and mission-database integration."],
-      ["The engineering work", "The workflow supported command and telemetry verification and hardware-in-the-loop test preparation. It brought together GUI behaviour, command construction, and the definitions used by the ground environment."],
-      ["What I took forward", "This work gave me a practical foundation in the relationship between an operator interface, a mission database, and a testable spacecraft command workflow."]
+      ["One choice narrows the next", "The interface uses each selection to offer the fields that apply to that command. When a command needs another argument, the operator can see that before generating the packet."],
+      ["Making a command inspectable", "I put the command summary, calculated checksum and expected response length together so someone preparing a test could check what they intended to send and what to look for in the reply. I also worked on the command and telemetry definitions used by Yamcs."]
     ],
-    takeaway: "The interface is one part of the system. Its inputs and outputs need to agree with the definitions around it.",
+    takeaway: "An operator needs to recognise both the command they built and the response they expect.",
     tags: ["Python", "PySide6 / Qt", "Yamcs", "XTCE / XML", "TM/TC", "HIL test preparation"]
   },
   ledger: {
     eyebrow: "03 / Independent software · Mac & Android",
-    title: "Familiar workflow. Digital clarity.",
-    summary: "Diamond Ledger / Heera Hisab translates an existing handwritten ledger workflow into a Gujarati-first offline application.",
+    title: "Heera Hisab · Diamond Ledger",
+    summary: "I built Heera Hisab, a Gujarati-first offline Mac and Android ledger, around the order in which someone records work on paper.",
     facts: [["Focus", "Accessible local software"], ["Platforms", "Mac and Android"], ["Data model", "Offline persistence"]],
     sections: [
-      ["The problem", "A familiar handwritten process carries a lot of domain knowledge in its entry order and calculations. Digitising it means understanding that workflow before choosing the interface."],
-      ["What I built", "I developed bilingual interfaces, automatic calculations, saved drafts, monthly reports, and backup/restore workflows. The design preserves the familiar entry sequence while making corrections and review easier."],
-      ["The engineering choices", "The desktop version combines Python and web interface technologies. The Android version connects a Java/WebView interface to native validation and SQLite storage. Touch interactions distinguish deliberate entries from ordinary scrolling, while drafts and recoverable operations protect work in progress."],
-      ["Where it stands", "Mac and Android versions have been packaged. Device-specific acceptance of the newest touch refinements remains a separate validation step. The illustration here uses an abstract workflow rather than actual ledger records."]
+      ["Keeping batches separate", "Two batches can belong to the same person on the same day. I gave each batch its own entry so a second save preserves the first. An interrupted entry can be reopened as a draft."],
+      ["Designing for a thumb", "A number grid doubles as a surface people scroll. I separated taps from swipes so moving through the grid leaves the count alone. Both platforms have been packaged. The latest touch changes still need a check on the physical phone."]
     ],
-    takeaway: "Good software can preserve the user’s way of thinking while making the state easier to inspect and recover.",
+    takeaway: "The unit that mattered in the ledger was a batch of work. The date alone couldn’t identify it.",
     tags: ["Python", "HTML / CSS / JavaScript", "Android / Java", "WebView", "SQLite", "Gujarati-first UX"]
   },
   gst: {
     eyebrow: "04 / Independent software · Desktop prototype",
-    title: "Make every output traceable.",
-    summary: "GST Local Pro is an offline tool developed for an accounting workflow, connecting spreadsheet import with explicit validation, human review, and export.",
+    title: "GST Local Pro",
+    summary: "I developed GST Local Pro for an accountant who needed to trace a reported figure back to the spreadsheet entries behind it.",
     facts: [["Focus", "Traceable data processing"], ["Platform", "Electron desktop application"], ["Status", "Packaged prototype"]],
     sections: [
-      ["The problem", "Spreadsheet reports can contain irregular structure, incomplete fields, and corrections that are easy to lose during conversion. A useful export workflow needs to make those issues visible to the person reviewing it."],
-      ["What I built", "I built an interface for importing reports, completing missing details, inspecting issues, and reviewing the output before export. Derived results retain a connection to their source rows, so corrections can be reviewed in context."],
-      ["The engineering choices", "The Electron/Node.js implementation uses fixed-point numerical handling, structured diagnostics, explicit corrections, encrypted drafts, and portable backups. Incomplete information remains visible rather than being silently filled in."],
-      ["Where it stands", "A desktop prototype has been packaged. Native Windows acceptance and live filing remain separate checks; this project overview makes no claim of portal certification or legal compliance. No client reports or business identifiers are displayed."]
+      ["From an issue to its source", "The offline desktop tool keeps the imported rows intact. When it flags an issue, the reviewer can follow it to the affected field and record a correction alongside the source."],
+      ["When an edit changes the answer", "Changing an input invalidates the previous export check. Reopening an encrypted draft also prompts a fresh review. A packaged desktop prototype supports this workflow. Native Windows acceptance and live filing are outside the validation completed so far."]
     ],
-    takeaway: "A conversion pipeline is more useful when a person can explain where every output came from.",
+    takeaway: "A checked export belongs to a particular set of inputs. Change those inputs and the check must run again.",
     tags: ["Electron", "Node.js", "JavaScript", "Spreadsheet processing", "Fixed-point arithmetic", "Data provenance"]
   },
   io: {
     eyebrow: "Engineering notebook / Team course project",
-    title: "Connect the lander to its relay.",
+    title: "When can an Io lander send data?",
     summary: "A coauthored communications and data-handling study within a conceptual Io lander mission-design project.",
     facts: [["Role", "Coauthor of subsystem study"], ["Context", "Team academic mission concept"], ["Focus", "Communication and data handling"]],
     sections: [
@@ -75,7 +67,7 @@ const cases = {
   },
   lifeSupport: {
     eyebrow: "Engineering notebook / Coauthored course review",
-    title: "Make life support a design driver.",
+    title: "Closing a habitat’s life-support loop",
     summary: "A coauthored narrative engineering review of closed-loop life support for permanent lunar and Martian surface habitats.",
     facts: [["Role", "Coauthor"], ["Context", "Planets & Life coursework"], ["Method", "Literature-based systems review"]],
     sections: [
@@ -89,7 +81,7 @@ const cases = {
   },
   entry: {
     eyebrow: "Engineering notebook / Individual coursework",
-    title: "Follow the entry physics.",
+    title: "What slows a capsule during entry?",
     summary: "Individual Python notebook studies connecting analytical entry dynamics with explicit physical assumptions.",
     facts: [["Role", "Individual notebook solutions"], ["Context", "Atmospheric-entry coursework"], ["Method", "Analytical models and plots"]],
     sections: [
@@ -101,9 +93,21 @@ const cases = {
     takeaway: "An interpretable curve needs both an equation and a clear account of the physics that equation leaves out.",
     tags: ["Python", "Jupyter notebooks", "Atmospheric entry", "Ballistic coefficient", "Analytical modelling"]
   },
+  structures: {
+    eyebrow: "Engineering notebook / Individual coursework",
+    title: "Where is the peak stress?",
+    summary: "In individual finite-element coursework, I used CATIA to investigate how a structure carries load and how the choice of result view shapes the answer.",
+    facts: [["Context", "Prescribed structural-analysis exercises"], ["Tool", "CATIA"], ["Method", "Finite-element analysis"]],
+    sections: [
+      ["Choosing where to look", "I compared stress sampled along a selected path with the peak across the whole modelled part. A path can miss a peak that lies a short distance to one side."],
+      ["Following the load", "In a truss exercise, I used the sign of each member’s axial force to distinguish tension from compression. In another model, I examined the forces and moments at the supports to see how they resisted the applied load."]
+    ],
+    takeaway: "Before quoting a maximum, I ask which part of the model the plot actually covers.",
+    tags: ["CATIA", "Finite-element analysis", "Stress fields", "Support reactions"]
+  },
   gestures: {
     eyebrow: "Engineering notebook / Personal software adaptation",
-    title: "Make gestures deliberate.",
+    title: "MiddleClick for the Magic Mouse",
     summary: "A personal Swift/AppKit fork of MiddleClick, adapting Magic Mouse touch gestures and their input lifecycle.",
     facts: [["Basis", "MiddleClick · GPL-3.0"], ["Contribution", "Personal gesture and control changes"], ["Status", "Working fork; device checks ongoing"]],
     sections: [
