@@ -1,4 +1,4 @@
-// Both experiments are readable sections when scripting is unavailable.
+// All experiments are readable sections when scripting is unavailable.
 const chooser = document.querySelector(".bench-switch");
 const tabs = Array.from(chooser.querySelectorAll("a"));
 const panels = tabs.map((tab) => document.querySelector(tab.hash).closest(".experiment"));

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none">
+  <title>Repeated measurements and a reference</title>
+  <desc>An illustrative instrument and chart show the same quantity measured repeatedly. The readings cluster slightly above a fixed reference. The drawing uses invented values.</desc>
+  <defs>
+    <radialGradient id="space" cx="40%" cy="46%" r="75%"><stop stop-color="#273e48"/><stop offset=".68" stop-color="#14252e"/><stop offset="1" stop-color="#0c1821"/></radialGradient>
+    <radialGradient id="face" cx="37%" cy="31%" r="92%"><stop stop-color="#e3d6b8"/><stop offset=".6" stop-color="#c0c3b0"/><stop offset="1" stop-color="#858f83"/></radialGradient>
+    <linearGradient id="rim" x1=".1" y1="0" x2=".8" y2="1"><stop stop-color="#f1e2c3"/><stop offset=".21" stop-color="#889a9a"/><stop offset=".49" stop-color="#374e58"/><stop offset=".73" stop-color="#9ea9a2"/><stop offset="1" stop-color="#4c636a"/></linearGradient>
+    <linearGradient id="instrument" x2="1" y2="1"><stop stop-color="#788d8d"/><stop offset=".4" stop-color="#415860"/><stop offset="1" stop-color="#253c47"/></linearGradient>
+    <pattern id="field" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" stroke="#b1c6bf" stroke-opacity=".08"/><circle r="1" fill="#abc8c5" opacity=".2"/></pattern>
+  </defs>
+  <path fill="url(#space)" d="M0 0h640v360H0z"/><path fill="url(#field)" d="M0 0h640v360H0z"/>
+  <g stroke="#8ca4a6" stroke-width=".9" opacity=".28">
+    <circle cx="159" cy="164" r="127" stroke-dasharray="2 7"/><path d="M17 164h32m221 0h25M159 24v24m0 235v22"/>
+    <path d="m36 307 103-23 129 18-103 24z"/>
+  </g>
+  <path d="M118 265h73l10 26-68 6-18-10z" fill="url(#instrument)" stroke="#8eaaa9"/>
+  <path d="m83 296 109-12 39 11-111 16z" fill="url(#rim)" stroke="#9ba9a4"/>
+  <path d="m83 296 37 15v6l-37-15Zm37 15 111-16v6l-111 16z" fill="#3c535b" stroke="#78908b"/>
+  <circle cx="159" cy="168" r="107" fill="#2a3f47" stroke="#9badab"/>
+  <circle cx="156" cy="160" r="107" fill="url(#rim)" stroke="#cbd1bf" stroke-width="1.5"/>
+  <circle cx="156" cy="160" r="99" fill="#374e55" stroke="#273943"/>
+  <circle cx="156" cy="160" r="94" fill="url(#face)" stroke="#c7cbb7"/>
+  <path d="M87 198a79 79 0 1 1 138 0" stroke="#5c655d"/>
+  <g stroke="#4b5854" stroke-linecap="square">
+<path d="M97.1 194.0L84.1 201.5" stroke-width="2"/>
+<path d="M84.7 191.7L80.2 193.8" stroke-width="1"/>
+<path d="M84.7 183.2L77.1 185.6" stroke-width="1"/>
+<path d="M79.7 176.2L74.8 177.3" stroke-width="1"/>
+<path d="M81.4 167.8L73.5 168.7" stroke-width="1"/>
+<path d="M88.0 160.0L73.0 160.0" stroke-width="2"/>
+<path d="M81.4 152.2L73.5 151.3" stroke-width="1"/>
+<path d="M79.7 143.8L74.8 142.7" stroke-width="1"/>
+<path d="M84.7 136.8L77.1 134.4" stroke-width="1"/>
+<path d="M84.7 128.3L80.2 126.2" stroke-width="1"/>
+<path d="M97.1 126.0L84.1 118.5" stroke-width="2"/>
+<path d="M92.9 114.2L88.9 111.2" stroke-width="1"/>
+<path d="M100.3 109.8L94.3 104.5" stroke-width="1"/>
+<path d="M103.8 102.0L100.5 98.3" stroke-width="1"/>
+<path d="M111.9 99.3L107.2 92.9" stroke-width="1"/>
+<path d="M122.0 101.1L114.5 88.1" stroke-width="2"/>
+<path d="M125.5 91.5L122.2 84.2" stroke-width="1"/>
+<path d="M131.9 85.8L130.4 81.1" stroke-width="1"/>
+<path d="M140.4 86.6L138.7 78.8" stroke-width="1"/>
+<path d="M147.8 82.4L147.3 77.5" stroke-width="1"/>
+<path d="M156.0 92.0L156.0 77.0" stroke-width="2"/>
+<path d="M164.2 82.4L164.7 77.5" stroke-width="1"/>
+<path d="M171.6 86.6L173.3 78.8" stroke-width="1"/>
+<path d="M180.1 85.8L181.6 81.1" stroke-width="1"/>
+<path d="M186.5 91.5L189.8 84.2" stroke-width="1"/>
+<path d="M190.0 101.1L197.5 88.1" stroke-width="2"/>
+<path d="M200.1 99.3L204.8 92.9" stroke-width="1"/>
+<path d="M208.2 102.0L211.5 98.3" stroke-width="1"/>
+<path d="M211.7 109.8L217.7 104.5" stroke-width="1"/>
+<path d="M219.1 114.2L223.1 111.2" stroke-width="1"/>
+<path d="M214.9 126.0L227.9 118.5" stroke-width="2"/>
+<path d="M227.3 128.3L231.8 126.2" stroke-width="1"/>
+<path d="M227.3 136.8L234.9 134.4" stroke-width="1"/>
+<path d="M232.3 143.8L237.2 142.7" stroke-width="1"/>
+<path d="M230.6 152.2L238.5 151.3" stroke-width="1"/>
+<path d="M224.0 160.0L239.0 160.0" stroke-width="2"/>
+<path d="M230.6 167.8L238.5 168.7" stroke-width="1"/>
+<path d="M232.3 176.2L237.2 177.3" stroke-width="1"/>
+<path d="M227.3 183.2L234.9 185.6" stroke-width="1"/>
+<path d="M227.3 191.7L231.8 193.8" stroke-width="1"/>
+<path d="M214.9 194.0L227.9 201.5" stroke-width="2"/>
+</g>
+  <path d="m128 180 25-25 54-40-47 49z" fill="#29444e"/>
+  <circle cx="156" cy="160" r="8" fill="#566b6c" stroke="#283d45" stroke-width="2"/>
+  <circle cx="155" cy="159" r="2.7" fill="#ccc5a5"/>
+  <path d="M129 205h54" stroke="#7d8578" stroke-width="1.1"/>
+  <g stroke="#9ab7b4" stroke-width="1.2"><path d="M299 87v164h296"/><path d="M298 111h297m-297 40h297m-297 40h297m-297 40h297" stroke-opacity=".22" stroke-dasharray="3 6"/></g>
+  <path d="M299 177h297" stroke="#e3b68d" stroke-width="2" stroke-dasharray="6 5"/>
+  <g stroke="#a4d5c9" stroke-opacity=".65" stroke-width="1.3">
+    <path d="M329 166v11m49-21v21m49-12v12m49-26v26m49-19v19m49-11v11"/>
+  </g>
+  <g fill="#c4e2d7" stroke="#335d60" stroke-width="2.6">
+    <circle cx="329" cy="166" r="5.3"/><circle cx="378" cy="156" r="5.3"/><circle cx="427" cy="165" r="5.3"/><circle cx="476" cy="151" r="5.3"/><circle cx="525" cy="158" r="5.3"/><circle cx="574" cy="166" r="5.3"/>
+  </g>
+  <path d="M478 145l26-28h73m-72 62 19 23h57" stroke="#95aea9"/>
+  <g font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#e1e8dd">
+    <text x="376" y="91">Repeated readings</text>
+    <text x="505" y="225" fill="#efc09a">Reference</text>
+    <text x="304" y="275" fill="#a7bfb9">First</text><text x="596" y="275" text-anchor="end" fill="#a7bfb9">Last</text>
+  </g>
+</svg>

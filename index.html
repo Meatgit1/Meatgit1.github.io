@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Meet Bhalani — aerospace engineering, solar-sail trajectory research, spacecraft ground systems, and thoughtful software. Master's student at FH Aachen.">
+  <meta name="description" content="Meet Bhalani studies aerospace engineering at FH Aachen. Explore his work in satellite operations, electrical calibration, spacecraft verification, and independent software.">
   <meta name="theme-color" content="#101a21">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Meet Bhalani — Aerospace engineering & computational systems">
-  <meta property="og:description" content="Explore Meet Bhalani’s work in solar sailing, spacecraft ground systems and offline software. Experiment with sail steering and vibration signals.">
+  <meta property="og:description" content="Meet the engineer behind the work, from a calibration bench and spacecraft ground systems to graduate research at FH Aachen.">
   <meta property="og:url" content="https://meetbhalani.tech/">
   <meta name="twitter:card" content="summary_large_image">
-  <meta property="og:image" content="https://meetbhalani.tech/assets/sail-cover.jpg">
-  <meta property="og:image:alt" content="Concept illustration of a reflective solar sail in space">
+  <meta property="og:image" content="https://meetbhalani.tech/assets/portfolio-preview.jpg">
+  <meta property="og:image:alt" content="Meet Bhalani’s engineering portfolio with a spacecraft, ground antenna, and receiver diagram">
   <link rel="canonical" href="https://meetbhalani.tech/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/styles.css">
@@ -19,6 +19,11 @@
   <link rel="stylesheet" href="assets/notebook.css">
   <link rel="stylesheet" href="assets/fieldbook.css">
   <link rel="stylesheet" href="assets/signals-lab.css">
+  <link rel="stylesheet" href="assets/portrait.css">
+  <link rel="stylesheet" href="assets/engineering-views.css">
+  <link rel="stylesheet" href="assets/calibration-lab.css">
+  <script type="module" src="assets/engineering-views.js"></script>
+  <script type="module" src="assets/calibration-lab.js"></script>
   <script type="module" src="assets/fieldbook.js"></script>
   <script type="module" src="assets/signals-lab.js"></script>
   <script src="assets/portfolio.js" defer></script>
@@ -32,41 +37,142 @@
       <a class="brand" href="#top" aria-label="Meet Bhalani, back to top"><span class="brand-sail" aria-hidden="true"></span>Meet Bhalani</a>
       <nav class="site-nav" aria-label="Main navigation" data-open="false">
         <button class="menu-toggle" type="button" aria-controls="primary-links" aria-expanded="false"><span>Menu</span><span class="menu-lines" aria-hidden="true"></span></button>
-        <div class="nav-links" id="primary-links"><a href="#work">Projects</a><a href="#workbench">Workbench</a><a href="#notebook">Notebook</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact</a></div>
+        <div class="nav-links" id="primary-links"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Projects</a><a href="#workbench">Workbench</a><a href="#notebook">Notebook</a><a class="nav-contact" href="#contact">Contact</a></div>
       </nav>
     </div>
   </header>
   <main id="main">
-    <section class="cover" id="top" aria-labelledby="hero-title">
-      <div class="cover-art"><img src="assets/sail-cover.jpg" width="1536" height="1024" alt="" fetchpriority="high"></div>
+    <section class="cover cover--engineering" id="top" aria-labelledby="hero-title">
       <div class="shell cover-inner">
         <div class="cover-copy">
           <p class="eyebrow"><span class="cover-rule"></span>Aerospace engineering · FH Aachen</p>
           <h1 id="hero-title">Meet <em>Bhalani</em></h1>
-          <p class="cover-lead">I study how sunlight can steer a spacecraft. I like understanding the physics well enough to explain it with a sketch you can change.</p>
-          <div class="cover-actions"><a class="button button-cover" href="#workbench">Try the workbench</a><a class="cover-secondary" href="#work">Explore projects</a></div>
+          <p class="cover-lead">I study aerospace engineering at FH Aachen. I support satellite operations, program calibration procedures, and build software that makes everyday work a little easier.</p>
+          <div class="cover-actions"><a class="button button-cover" href="#about">Why aerospace?</a><a class="cover-secondary" href="#workbench">Try the workbench</a></div>
         </div>
-        <p class="cover-caption">Concept illustration<br><strong>Reflective solar sail</strong></p>
+        <figure class="engineering-views" aria-label="Explore Meet’s engineering work">
+          <fieldset class="engineering-selector">
+            <legend>Choose an engineering view</legend>
+            <input type="radio" id="eng-ground" name="engineering-view" value="ground" checked>
+            <label for="eng-ground">Ground systems</label>
+            <input type="radio" id="eng-measure" name="engineering-view" value="measure">
+            <label for="eng-measure">Measurements</label>
+            <input type="radio" id="eng-sail" name="engineering-view" value="sail">
+            <label for="eng-sail">Solar sailing</label>
+          </fieldset>
+          <div class="eng-scenes">
+            <div class="eng-panel" data-eng-panel="ground">
+              <div class="eng-art">
+                <img src="assets/view-ground.svg" width="640" height="360" alt="A spacecraft, a ground antenna and a receiver joined by a schematic signal path.">
+                <svg class="eng-pulse" viewBox="0 0 640 360" aria-hidden="true" focusable="false">
+                  <path class="eng-route" d="M437 64 302 176 292 186 237 241 240 304 Q263 314 303 309 H382 L403 291 H438" fill="none" stroke="#f1bc84" stroke-width="2.4" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" opacity="0"/>
+                  <circle class="eng-packet" r="5" fill="#ffce95" stroke="#342f2c" stroke-width="1.5" opacity="0"/>
+                </svg>
+              </div>
+              <div class="eng-annotation">
+                <a href="#ground">Explore ground software</a>
+                <button class="eng-trace" type="button" hidden>Trace signal</button>
+                <span class="eng-status" role="status" aria-live="polite"></span>
+              </div>
+            </div>
+            <div class="eng-panel" data-eng-panel="measure">
+              <div class="eng-art"><img src="assets/view-measurements.svg" width="640" height="360" loading="lazy" alt="A conceptual instrument beside six repeated readings clustered above a fixed reference."></div>
+              <div class="eng-annotation"><a href="#calibration-lab">Try the calibration experiment</a></div>
+            </div>
+            <div class="eng-panel" data-eng-panel="sail">
+              <div class="eng-art"><img src="assets/sail-cover.jpg" width="1536" height="1024" loading="lazy" alt="Concept illustration of a reflective solar sail above a planetary horizon."></div>
+              <div class="eng-annotation"><a href="#sail-lab">Tilt the solar sail</a></div>
+            </div>
+          </div>
+        </figure>
       </div>
     </section>
     <nav class="domain-bar" aria-label="Areas of work"><div class="shell domain-grid">
-      <a href="#project-sail"><small>Research</small><span>Trajectory optimisation</span></a>
-      <a href="#ground"><small>Professional practice</small><span>Spacecraft ground systems</span></a>
-      <a href="#project-ledger"><small>Independent software</small><span>Tools for everyday work</span></a>
+      <a href="#study-path"><small>At FH Aachen</small><span>Space exploration engineering</span></a>
+      <a href="#ground"><small>In satellite operations</small><span>Spacecraft ground systems</span></a>
+      <a href="#calibration"><small>On the test bench</small><span>Calibration &amp; automation</span></a>
     </div></nav>
+    <section class="portrait-section shell section-space" id="about" aria-labelledby="about-title">
+      <div class="portrait-body" id="approach">
+        <p class="eyebrow">About me</p>
+        <h2 id="about-title">What’s <em>up there?</em></h2>
+        <p class="portrait-question" lang="gu">ત્યાં ઉપર શું હશે?</p>
+        <div class="portrait-story">
+          <p>I used to look up at the stars and wonder what was out there. I chose aerospace because I wanted to understand how we could actually get there. Someone has to build the rocket, design the satellite, and keep it working once it’s up there.</p>
+          <p>I’m just as interested in what happens when satellites look back at Earth. Someone finding their way with a phone or getting online through a satellite link is using space technology to do something ordinary. I love that about this field.</p>
+          <p>The part I enjoy most is saving someone time or effort. That might mean programming a calibration procedure a colleague can run again, or building a ledger that lets someone enter the day’s work in the Gujarati they already use. Those projects belong together for me.</p>
+        </div>
+      </div>
+      <aside class="study-path" id="study-path" aria-labelledby="study-title"><h3 id="study-title">My path at FH Aachen</h3>
+        <div><p class="eyebrow">B.Eng. · Aerospace Engineering</p><p>Studied flight mechanics, thermals, and structures. For my thesis with German Orbital Systems, I built a graphical tool for checking CubeSat propulsion commands.</p><a href="#project-command">Bachelor’s thesis</a></div>
+        <div><p class="eyebrow">M.Sc. Aerospace Engineering · Space Exploration</p><p>My studies connect mission design with the systems that make a mission possible. In a team concept for an Io lander, I studied when the lander could actually send its data through a relay.</p><a href="#study-comms">Io communications study</a></div>
+      </aside>
+    </section>
+    <section class="experience-band" id="experience" aria-labelledby="experience-title">
+      <div class="shell section-space">
+        <p class="eyebrow">Working-student experience</p>
+        <h2 id="experience-title">On the ground and in the lab</h2>
+        <div class="experience-roles">
+          <article id="ground"><p class="role-label">Systems Engineering &amp; Satellite Operations</p><h3>German Orbital Systems</h3>
+            <p>I’ve supported satellite passes and telemetry checks as part of the operations team. Between passes, my work has included maintaining command and telemetry definitions, testing with engineering models, and documenting issues so another engineer can reproduce them.</p>
+            <p>My bachelor’s thesis grew out of the command-verification side of that work. I built a Python interface to inspect how a propulsion command was represented before testing.</p>
+            <a href="#project-command">Explore the verification tool</a></article>
+          <article id="calibration"><p class="role-label">Calibration Laboratory · Working Student</p><h3>Megger</h3>
+            <p>I program and test calibration procedures in Fluke MET/CAL. For each test point, I trace the allowed tolerance back to the instrument specification. Another technician needs to be able to repeat the check and understand the result.</p>
+            <p>I developed and tested a tool to automate an instrument calibration workflow. My lab work also includes hands-on calibration and repair, and reviewing how the reporting software presents the results.</p>
+            <div class="role-actions"><button type="button" class="role-case js-only" data-case="calibration" aria-haspopup="dialog">Inside a MET/CAL procedure</button><a href="#calibration-lab">Try the calibration experiment</a></div></article>
+        </div>
+      </div>
+    </section>
     <section class="work-section shell section-space" id="work" aria-labelledby="work-title">
-      <div class="section-heading"><div><p class="eyebrow">Project portfolio</p><h2 id="work-title">Selected work</h2></div><p class="section-intro">Four projects and the decisions behind them, from steering a sail to making an accountant’s export traceable.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Project portfolio</p><h2 id="work-title">Selected work</h2></div><p class="section-intro">My bachelor’s verification tool, my master’s research, and two offline applications built around the people who use them.</p></div>
       <div class="work-toolbar js-only"><div class="filters" role="group" aria-label="Filter projects"><button type="button" class="filter is-active" data-filter="all" aria-pressed="true">All work <span>04</span></button><button type="button" class="filter" data-filter="aerospace" aria-pressed="false">Aerospace <span>02</span></button><button type="button" class="filter" data-filter="software" aria-pressed="false">Software <span>02</span></button></div><p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all 4 projects</p></div>
       <div class="project-grid">
-        <article class="project-card" data-category="aerospace" id="project-sail"><div class="project-image project-image-dark"><img src="assets/work-sail.svg" alt="An original schematic of solar-sail geometry and a trajectory-refinement workflow." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Master’s research</span><span class="project-status"><span aria-hidden="true"></span>Ongoing</span></div><h3>Solar-sail rendezvous</h3><p>How I take a steering history found by evolutionary search, refine it, and check the resulting encounter independently.</p><ul class="tags" aria-label="Technologies and methods"><li>C++ / Python</li><li>CasADi / Ipopt</li><li>Orbital dynamics</li></ul><button class="case-link js-only" type="button" data-case="sail" aria-haspopup="dialog">Explore the research</button></article>
         <article class="project-card" data-category="aerospace" id="project-command"><div class="project-image"><img src="assets/work-command.svg" alt="A conceptual workflow connecting operator inputs, command checks and ground software." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Bachelor’s thesis</span><span>Spacecraft verification</span></div><h3>A command the operator can check</h3><p>My bachelor’s thesis brought propulsion command preparation, verification, and mission-database definitions into a graphical workflow.</p><ul class="tags" aria-label="Technologies and methods"><li>Python / PySide6</li><li>Yamcs</li><li>XTCE / XML</li></ul><button class="case-link js-only" type="button" data-case="command" aria-haspopup="dialog">Explore the thesis</button></article>
+        <article class="project-card" data-category="aerospace" id="project-sail"><div class="project-image project-image-dark"><img src="assets/work-sail.svg" alt="An original schematic of solar-sail geometry and a trajectory-refinement workflow." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Master’s research</span><span class="project-status"><span aria-hidden="true"></span>Ongoing</span></div><h3>Solar-sail rendezvous</h3><p>How I take a steering history found by evolutionary search, refine it, and check the resulting encounter independently.</p><ul class="tags" aria-label="Technologies and methods"><li>C++ / Python</li><li>CasADi / Ipopt</li><li>Orbital dynamics</li></ul><button class="case-link js-only" type="button" data-case="sail" aria-haspopup="dialog">Explore the research</button></article>
         <article class="project-card" data-category="software" id="project-ledger"><div class="project-image"><img src="assets/work-ledger.svg" alt="A synthetic ledger interface showing entry, review and report stages without real records." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Independent software</span><span>Mac &amp; Android</span></div><h3>Heera Hisab · Diamond Ledger</h3><p>A Gujarati-first ledger that keeps the entry order of a handwritten book and lets people pick up a draft offline.</p><ul class="tags" aria-label="Technologies and methods"><li>JavaScript / Python</li><li>Android / Java</li><li>SQLite</li></ul><button class="case-link js-only" type="button" data-case="ledger" aria-haspopup="dialog">Explore the project</button></article>
         <article class="project-card" data-category="software" id="project-gst"><div class="project-image"><img src="assets/work-gst.svg" alt="An abstract spreadsheet-to-review pipeline with validation and export stages, using no client data." width="800" height="460" loading="lazy"></div><div class="project-meta"><span>Independent software</span><span>Desktop prototype</span></div><h3>GST Local Pro</h3><p>An offline desktop tool that lets an accountant trace a reported figure to the spreadsheet rows behind it.</p><ul class="tags" aria-label="Technologies and methods"><li>Electron / Node.js</li><li>Data validation</li><li>Review workflows</li></ul><button class="case-link js-only" type="button" data-case="gst" aria-haspopup="dialog">Explore the project</button></article>
       </div><p class="work-note">Illustrations show the engineering concepts. The software examples use fictional records.</p>
     </section>
     <section class="bench-section" id="workbench" aria-labelledby="bench-title"><div class="shell section-space">
-      <div class="section-heading"><div><p class="eyebrow">Interactive models</p><h2 id="bench-title">The workbench</h2></div><p class="section-intro">Change one input and watch what follows. Both experiments use illustrative values.</p></div>
-      <nav class="bench-switch" aria-label="Choose an experiment"><a id="choose-sail" href="#sail-lab">Solar sailing</a><a id="choose-signal" href="#signals-lab">Vibration signals</a></nav>
+      <div class="section-heading"><div><p class="eyebrow">Interactive models</p><h2 id="bench-title">The workbench</h2></div><p class="section-intro">Change one input and watch what follows. The three experiments use illustrative values.</p></div>
+      <nav class="bench-switch" aria-label="Choose an experiment"><a id="choose-calibration" href="#calibration-lab">Calibration</a><a id="choose-sail" href="#sail-lab">Solar sailing</a><a id="choose-signal" href="#signals-lab">Vibration signals</a></nav>
+      <div class="experiment" id="experiment-calibration">
+        <div class="experiment-copy">
+          <p class="eyebrow">Measurement &amp; calibration</p>
+          <h3>Can an instrument repeat the wrong reading?</h3>
+          <p>Suppose the reference reads 50. Five readings from an instrument cluster near 54. They agree closely with each other, yet their average sits four units above the reference.</p>
+          <div class="try-note"><strong>Try it</strong><p>Centre the mean on the reference, then widen the spread. What changes about an individual reading? What happens to the average?</p></div>
+          <details class="gujarati-note"><summary>Read the idea in Gujarati <span lang="gu">· ગુજરાતી</span></summary><p lang="gu">એક જ સંદર્ભ સામે પાંચ વાર માપ લો. પાંચેય માપ એકબીજાની નજીક હોય તો પણ તેમની સરેરાશ સંદર્ભથી દૂર હોઈ શકે. અહીં ફેલાવો વધારો અને જુઓ કે સરેરાશ શા માટે એની જગ્યાએ જ રહે છે.</p></details>
+        </div>
+        <figure class="cal-lab" id="calibration-lab" aria-labelledby="cal-title">
+          <figcaption id="cal-title">Five readings against a reference</figcaption>
+          <div class="cal-settings" hidden>
+            <fieldset><legend>Mean offset</legend><div class="cal-choices">
+              <label><input type="radio" name="cal-offset" value="-4"> −4</label>
+              <label><input type="radio" name="cal-offset" value="0"> 0</label>
+              <label><input type="radio" name="cal-offset" value="4" checked> +4</label>
+            </div></fieldset>
+            <fieldset><legend>Reading spread</legend><div class="cal-choices">
+              <label><input type="radio" name="cal-spread" value="0.5" checked> Narrow</label>
+              <label><input type="radio" name="cal-spread" value="2"> Wide</label>
+            </div></fieldset>
+          </div>
+          <ul class="cal-key" aria-label="Plot legend"><li><i class="cal-key-ref" aria-hidden="true"></i>Reference</li><li><i class="cal-key-point" aria-hidden="true"></i>Reading</li><li><i class="cal-key-mean" aria-hidden="true"></i>Mean</li></ul>
+          <svg viewBox="0 0 350 175" aria-hidden="true" focusable="false">
+            <g class="cal-guides"><path d="M40 18V133M110 18V133M250 18V133M320 18V133M40 29H320M40 49H320M40 69H320M40 89H320M40 109H320M40 133H320"/></g>
+            <path d="M180 15V133" class="cal-reference"/>
+            <g class="cal-axis" text-anchor="end"><text x="29" y="33">1</text><text x="29" y="53">2</text><text x="29" y="73">3</text><text x="29" y="93">4</text><text x="29" y="113">5</text></g>
+            <g class="cal-points"><circle cx="229" cy="29" r="4.7"/><circle cx="243" cy="49" r="4.7"/><circle cx="222" cy="69" r="4.7"/><circle cx="250" cy="89" r="4.7"/><circle cx="236" cy="109" r="4.7"/></g>
+            <path class="cal-mean" d="m0 124 5 5-5 5-5-5z" transform="translate(236 0)"/>
+            <g class="cal-axis" text-anchor="middle"><text x="40" y="153">40</text><text x="110" y="153">45</text><text x="180" y="153">50</text><text x="250" y="153">55</text><text x="320" y="153">60</text></g>
+          </svg>
+          <p class="cal-reading" aria-live="polite" aria-atomic="true">Mean 54, which is 4 above the reference. The five readings span 53 to 55.</p>
+          <details class="cal-details"><summary>Readings and assumptions</summary>
+            <p>Readings in order: <span class="cal-values">53.5, 54.5, 53, 55, 54</span>. These are synthetic values on a unitless scale. The reference stays at 50. The five readings have symmetric deviations by construction, so changing the spread preserves their mean.</p>
+          </details>
+        </figure>
+      </div>
       <div class="experiment" id="experiment-sail">
         <div class="experiment-copy"><p class="eyebrow">Orbital mechanics</p><h3>Can sunlight push a sail sideways?</h3><p>Face the sail towards the Sun and its push points straight out. Tilt it and some of that acceleration points sideways. The total push changes too.</p>
           <div class="try-note"><strong>Try it</strong><p>Compare +35° and −35°. Which component flips sign? Now try turning the sail edge-on.</p></div>
@@ -126,7 +232,7 @@
       </div>
     </div></section>
     <section class="notebook-section shell section-space" id="notebook" aria-labelledby="notebook-title">
-      <div class="section-heading"><div><p class="eyebrow">Coursework &amp; personal tools</p><h2 id="notebook-title">Engineering notebook</h2></div><p class="section-intro">Short studies on spacecraft, habitats, and human input. Each note identifies my contribution and the limits of the work.</p></div>
+      <div class="section-heading"><div><p class="eyebrow">Coursework &amp; personal tools</p><h2 id="notebook-title">Engineering notebook</h2></div><p class="section-intro">Short studies on spacecraft, structures, polar hardware, and human input. Each note identifies my contribution and the limits of the work.</p></div>
       <div class="notebook-grid">
         <article class="notebook-card structures-card" id="study-structures">
           <div class="structures-figure">
@@ -135,6 +241,11 @@
           <div class="structures-copy"><p class="notebook-meta">Individual coursework · Structural mechanics</p><h3>Where is the peak stress?</h3>
             <p>A line through a finite-element model only tells you about the points on that line. In CATIA coursework I compared a path maximum with the peak across the whole part, then examined member forces and support reactions in separate exercises.</p>
             <button class="case-link js-only" type="button" data-case="structures" aria-haspopup="dialog">Read the structural study</button></div>
+        </article>
+        <article class="notebook-card notebook-polar" id="study-polar">
+          <div class="notebook-card-top"><p class="notebook-meta">Mechanical team · FH Aachen</p></div>
+          <h3>SCRAT polar ice station</h3><p>In a student team, I worked on the mechanical concept for an autonomous station intended for drone deployment. My contribution covered the structure, material selection, thermal insulation, and design documentation.</p>
+          <ul class="tags" aria-label="Topics"><li>Structural concept</li><li>Thermal insulation</li><li>Material selection</li></ul>
         </article>
         <article class="notebook-card" id="study-comms">
           <div class="notebook-card-top"><p class="notebook-meta">Team course project · Mission concept</p><svg class="notebook-icon" viewBox="0 0 120 64" aria-hidden="true"><path d="M9 53H111M21 52V41L31 31L41 41V52M25 41H37M31 31V22" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M40 27Q58 10 80 19M45 32Q62 18 78 25" fill="none" stroke="#b84625" stroke-width="1.5" stroke-dasharray="3 3"/><g transform="translate(88 18) rotate(-22)" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="-6" y="-5" width="12" height="10"/><path d="M-20 -7H-9V7H-20ZM9 -7H20V7H9ZM0 5V12"/></g></svg></div>
@@ -151,6 +262,11 @@
           <h3>What slows a capsule during entry?</h3><p>Individual Python notebooks exploring how ballistic coefficient, entry angle, and atmospheric density shape capsule deceleration—and where simplified models reach their limits.</p>
           <ul class="tags" aria-label="Topics"><li>Python notebooks</li><li>Analytical models</li><li>Model assumptions</li></ul><button class="case-link js-only" type="button" data-case="entry" aria-haspopup="dialog">Read the study</button>
         </article>
+        <article class="notebook-card" id="study-flashlight">
+          <div class="notebook-card-top"><p class="notebook-meta">Bachelor’s project · Additive manufacturing</p></div>
+          <h3>A flashlight from CAD to print</h3><p>In this bachelor’s project, CAD and additive manufacturing came together in a working flashlight prototype.</p>
+          <ul class="tags" aria-label="Topics"><li>CAD</li><li>Prototyping</li><li>3D printing</li></ul>
+        </article>
         <article class="notebook-card" id="study-gestures">
           <div class="notebook-card-top"><p class="notebook-meta">Personal fork · macOS utility</p><svg class="notebook-icon" viewBox="0 0 120 64" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="43" y="6" width="34" height="52" rx="16"/><path d="M60 6V22"/></g><g fill="none" stroke="#b84625" stroke-width="1.5"><path d="M12 27H31L26 22M31 27L26 32M108 27H89L94 22M89 27L94 32"/><circle cx="52" cy="29" r="3"/><circle cx="68" cy="29" r="3"/></g></svg></div>
           <h3>MiddleClick for the Magic Mouse</h3><p>A personal Swift/AppKit adaptation for Magic Mouse gestures, with intent checks, separate sensitivity controls, and cancellation when the input context changes.</p>
@@ -158,20 +274,8 @@
         </article>
       </div>
     </section>
-    <section class="ground-section" id="ground" aria-labelledby="ground-title"><div class="ground-inner shell"><div class="ground-label"><p class="eyebrow">Professional experience</p><span class="company-mark">GOS<span class="company-orbit" aria-hidden="true"></span></span><p>Ground segment engineering</p></div><div class="ground-copy"><h2 id="ground-title">Ground software that another engineer can pick up</h2><p>At GOS, I work on the ground-side software that describes spacecraft commands and telemetry. Part of my job is making a subsystem change understandable to the engineer who has to integrate it.</p><p>I contribute mission-database changes, write regression checks, and document how to build and hand over the software.</p><div class="ground-areas"><span>Subsystem integration</span><span>Regression checks</span><span>Software handover</span></div><p class="ground-stack">Yamcs <span>·</span> XTCE / XML <span>·</span> Python <span>·</span> Java</p></div></div></section>
-    <section class="profile-section shell section-space" id="about" aria-labelledby="about-title">
-      <div class="profile-lead"><p class="eyebrow">About Meet</p><h2 id="about-title">How I learn<br><em>and build</em></h2>
-        <p>I’m an aerospace engineering master’s student at FH Aachen, specialising in Space Exploration Engineering. My bachelor’s work there took me into spacecraft command verification.</p>
-        <p>When an equation is hard to follow, I pick one quantity, track its units through the code, and plot it. I often work through the physical intuition in Gujarati before returning to the maths.</p>
-      </div>
-      <div class="practice" id="approach"><h3>Decisions from my work</h3>
-        <article><p class="eyebrow">Trajectory research</p><h4>Replay the steering history.</h4><p>A solver returns a candidate. Propagating its controls again lets me check where the spacecraft actually arrives.</p><a href="#project-sail">Solar-sail research</a></article>
-        <article><p class="eyebrow">Engineering software</p><h4>Keep the original entry in sight.</h4><p>In the accounting tool, a reviewer can follow a number back to its source row. That changes how easily they can investigate an unexpected total.</p><a href="#project-gst">GST Local Pro</a></article>
-        <article><p class="eyebrow">Team engineering</p><h4>Write for the next engineer.</h4><p>For a ground-software handover, I document the build and the checks that another person can repeat.</p><a href="#ground">Ground segment work</a></article>
-      </div>
-    </section>
     <section class="contact-band" id="contact" aria-labelledby="contact-title"><div class="shell contact-inner">
-      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Find me on GitHub.</h2><p>If a project here overlaps with your work, you can find my public profile there.</p></div>
+      <div><p class="eyebrow">Contact</p><h2 id="contact-title">Find me on GitHub.</h2><p>I’m interested in spacecraft operations, measurement automation, and practical software. You can find my public projects there.</p></div>
       <a class="button button-cover" href="https://github.com/Meatgit1" target="_blank" rel="noopener noreferrer">GitHub · Meatgit1</a>
     </div></section>
   </main>

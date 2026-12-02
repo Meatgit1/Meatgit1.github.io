@@ -2,7 +2,7 @@
 
 A responsive, buildless portfolio at **https://meetbhalani.tech**.
 
-The site brings together solar-sail trajectory research, a CubeSat command-verification bachelor's thesis, ground-segment contributions at GOS, and two independent software projects. The workbench pairs an ideal-sail explorer with a vibration lab inspired by individual MATLAB coursework. The engineering notebook covers structural mechanics, Io communications, life support, atmospheric entry and a personal MiddleClick adaptation.
+Meet’s introduction connects his interest in space exploration with his interest in building useful tools. The site covers satellite operations at German Orbital Systems, calibration programming at Megger, degree work at FH Aachen, and independent software projects. The workbench offers calibration, solar-sail and vibration experiments. The notebook includes polar-station team work, a 3D-printed flashlight and additional academic studies.
 
 ## Edit the site
 
@@ -13,6 +13,9 @@ The site brings together solar-sail trajectory research, a CubeSat command-verif
 - `assets/sail-model.mjs`: public, normalized ideal-sail physics and diagram geometry.
 - `assets/sail-explorer.js` and `assets/sail-explorer.css`: angle slider, drag handle, presets, readouts, and presentation.
 - `tests/sail-model.test.mjs`: analytic reference cases, vector invariants, geometry, and boundary checks.
+- `assets/engineering-views.css` and `assets/engineering-views.js` provide the selectable homepage illustrations and the ground-signal trace.
+- `assets/portrait.css` styles the About and professional experience sections.
+- `assets/calibration-lab.css` and `assets/calibration-lab.js` provide the synthetic comparison of measurement offset and spread.
 - `assets/fieldbook.css` and `assets/fieldbook.js` style the portfolio, manage the workbench tabs and honour reduced-motion preferences.
 - `assets/signals-lab.js`, `assets/signals-lab.css` and `assets/signals-model.mjs` implement the synthetic vibration experiment.
 - `assets/sail-cover.jpg` is an AI-generated concept illustration. The SVGs are conceptual diagrams.

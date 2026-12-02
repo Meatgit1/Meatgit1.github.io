@@ -3,8 +3,20 @@
 document.documentElement.classList.replace("no-js", "js");
 
 const cases = {
+  calibration: {
+    eyebrow: "Working-student engineering · Megger",
+    title: "Programming a calibration procedure",
+    summary: "A technician needs a repeatable way to compare an instrument with a reference. I translate the instrument specification into test points and checks in Fluke MET/CAL.",
+    facts: [["Role", "Calibration laboratory working student"], ["Work", "Procedure programming and testing"], ["Platform", "Fluke MET/CAL"]],
+    sections: [
+      ["From specification to check", "Different test points can have different tolerance rules. I review which specification applies and check the procedure against it. That gives the person running or reviewing the test a way to trace a decision back to its source."],
+      ["From result to certificate", "I also review how the MET/TEAM reporting workflow carries measurement results and the procedure revision into a calibration certificate. If the certificate drops that context, a later reviewer has a harder time reconstructing the check."]
+    ],
+    takeaway: "A useful automation saves the technician repeated work and still lets them explain a result.",
+    tags: ["MET/CAL", "Measurement automation", "Specification review", "Calibration reporting"]
+  },
   sail: {
-    eyebrow: "01 / Master’s research · Ongoing",
+    eyebrow: "Master’s research · Ongoing",
     title: "Solar-sail rendezvous",
     summary: "Crossing a planet’s orbit is only part of a rendezvous. The spacecraft must arrive alongside the planet with the right velocity.",
     facts: [["Focus", "Interplanetary rendezvous"], ["Context", "M.Sc. research · FH Aachen"], ["Status", "Research in progress"]],
@@ -16,7 +28,7 @@ const cases = {
     tags: ["C++", "Python", "CasADi", "Ipopt", "Multiple shooting", "Numerical integration", "Orbital dynamics"]
   },
   command: {
-    eyebrow: "02 / Bachelor’s thesis · Completed",
+    eyebrow: "Bachelor’s thesis · Completed",
     title: "A command the operator can check",
     summary: "For my bachelor’s thesis at FH Aachen with German Orbital Systems, I built an operator interface for checking commands to a CubeSat propulsion system.",
     facts: [["Focus", "Command and telemetry verification"], ["Context", "Bachelor’s thesis · FH Aachen / GOS"], ["Interface", "Python / PySide6"]],
@@ -28,7 +40,7 @@ const cases = {
     tags: ["Python", "PySide6 / Qt", "Yamcs", "XTCE / XML", "TM/TC", "HIL test preparation"]
   },
   ledger: {
-    eyebrow: "03 / Independent software · Mac & Android",
+    eyebrow: "Independent software · Mac & Android",
     title: "Heera Hisab · Diamond Ledger",
     summary: "I built Heera Hisab, a Gujarati-first offline Mac and Android ledger, around the order in which someone records work on paper.",
     facts: [["Focus", "Accessible local software"], ["Platforms", "Mac and Android"], ["Data model", "Offline persistence"]],
@@ -40,7 +52,7 @@ const cases = {
     tags: ["Python", "HTML / CSS / JavaScript", "Android / Java", "WebView", "SQLite", "Gujarati-first UX"]
   },
   gst: {
-    eyebrow: "04 / Independent software · Desktop prototype",
+    eyebrow: "Independent software · Desktop prototype",
     title: "GST Local Pro",
     summary: "I developed GST Local Pro for an accountant who needed to trace a reported figure back to the spreadsheet entries behind it.",
     facts: [["Focus", "Traceable data processing"], ["Platform", "Electron desktop application"], ["Status", "Packaged prototype"]],
